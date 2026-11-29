@@ -1,6 +1,6 @@
-Stand: 2026-11-28 11:59 UTC
+Stand: 2026-11-29 12:12 UTC
 Live: 362 Sender (neu gebaut)
-Filme & Co.: 8022 Einträge aus MediathekView-Filmliste: 3049 Filme, 1467 Krimis, 30 Serien, 12752 Dokus, 581 Kinderfilme
+Filme & Co.: 8025 Einträge aus MediathekView-Filmliste: 3048 Filme, 1470 Krimis, 30 Serien, 12728 Dokus, 597 Kinderfilme
 
 Kategorien:
    27  DE | ARD & ZDF
@@ -20,17 +20,17 @@ Kategorien:
    80  FILME | Neu
   107  FILME | Komödie
   392  FILME | Liebe & Romantik
-   53  FILME | Drama
+   54  FILME | Drama
    20  FILME | Thriller
    43  FILME | Western
    14  FILME | Historie & Biografie
     9  FILME | Familie
-  356  FILME | A–C
+  357  FILME | A–C
   476  FILME | D–F
-  395  FILME | G–I
+  394  FILME | G–I
   381  FILME | J–L
   288  FILME | M–O
-  487  FILME | P–S
+  486  FILME | P–S
   666  FILME | T–Z & 0–9
   464  KRIMIS | Tatort
    74  KRIMIS | Polizeiruf 110
@@ -43,10 +43,10 @@ Kategorien:
    22  KRIMIS | Helen Dorn
    29  KRIMIS | Mankells Wallander
    24  KRIMIS | München Mord
-   29  KRIMIS | Nord bei Nordwest
+   30  KRIMIS | Nord bei Nordwest
    17  KRIMIS | Stralsund
    60  KRIMIS | Wilsberg
-  593  KRIMIS | Weitere Krimis
+  595  KRIMIS | Weitere Krimis
   150  KINDER | Filme & Märchen
   120  DOKUS | Natur & Tiere
   120  DOKUS | Geschichte
@@ -91,4 +91,4 @@ Kategorien:
     6  TR | Religion
 
 Meldungen:
-716341 Mediathek-Einträge gelesen (MediathekView-Filmliste)
+716015 Mediathek-Einträge gelesen (MediathekView-Filmliste)

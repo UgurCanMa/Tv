@@ -1,52 +1,52 @@
-Stand: 2026-12-01 21:33 UTC
-Live: 363 Sender (neu gebaut)
-Filme & Co.: 8055 Einträge aus MediathekView-Filmliste: 3071 Filme, 1476 Krimis, 30 Serien, 12681 Dokus, 602 Kinderfilme
+Stand: 2026-12-03 02:40 UTC
+Live: 352 Sender (neu gebaut)
+Filme & Co.: 8056 Einträge aus MediathekView-Filmliste: 3068 Filme, 1480 Krimis, 30 Serien, 12643 Dokus, 604 Kinderfilme
 
 Kategorien:
    27  DE | ARD & ZDF
-   15  DE | Film-Sender
-   36  DE | Serien-Sender
-   24  DE | Nachrichten & Doku
+    9  DE | Film-Sender
+   30  DE | Serien-Sender
+   23  DE | Nachrichten & Doku
    11  DE | Sport
     8  DE | Kinder
    19  DE | Musik
    16  TR | Hauptsender
-   15  TR | Nachrichten
+   16  TR | Nachrichten
     4  TR | Sport
     9  TR | Kinder
-   12  TR | Musik
+   13  TR | Musik
     2  TR | Doku
    29  EN | Film-Sender (Englisch)
    80  FILME | Neu
-  108  FILME | Komödie
-  392  FILME | Liebe & Romantik
+  107  FILME | Komödie
+  391  FILME | Liebe & Romantik
    55  FILME | Drama
-   20  FILME | Thriller
-   43  FILME | Western
+   21  FILME | Thriller
+   44  FILME | Western
    14  FILME | Historie & Biografie
     8  FILME | Familie
-  360  FILME | A–C
-  476  FILME | D–F
-  391  FILME | G–I
-  399  FILME | J–L
-  287  FILME | M–O
-  485  FILME | P–S
-  673  FILME | T–Z & 0–9
+  364  FILME | A–C
+  481  FILME | D–F
+  393  FILME | G–I
+  401  FILME | J–L
+  286  FILME | M–O
+  482  FILME | P–S
+  661  FILME | T–Z & 0–9
   467  KRIMIS | Tatort
    75  KRIMIS | Polizeiruf 110
-   23  KRIMIS | Der Bozen-Krimi
+   24  KRIMIS | Der Bozen-Krimi
    39  KRIMIS | Der Usedom-Krimi
    23  KRIMIS | Der Zürich-Krimi
    23  KRIMIS | Die Toten vom Bodensee
-   18  KRIMIS | Donna Leon
+   19  KRIMIS | Donna Leon
    28  KRIMIS | Friesland
    22  KRIMIS | Helen Dorn
    29  KRIMIS | Mankells Wallander
    24  KRIMIS | München Mord
    30  KRIMIS | Nord bei Nordwest
    17  KRIMIS | Stralsund
-   60  KRIMIS | Wilsberg
-  596  KRIMIS | Weitere Krimis
+   61  KRIMIS | Wilsberg
+  597  KRIMIS | Weitere Krimis
   150  KINDER | Filme & Märchen
   120  DOKUS | Natur & Tiere
   120  DOKUS | Geschichte
@@ -91,4 +91,4 @@ Kategorien:
     6  TR | Religion
 
 Meldungen:
-716783 Mediathek-Einträge gelesen (MediathekView-Filmliste)
+717352 Mediathek-Einträge gelesen (MediathekView-Filmliste)

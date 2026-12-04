@@ -1,6 +1,6 @@
-Stand: 2026-12-03 02:40 UTC
+Stand: 2026-12-04 04:33 UTC
 Live: 352 Sender (neu gebaut)
-Filme & Co.: 8056 Einträge aus MediathekView-Filmliste: 3068 Filme, 1480 Krimis, 30 Serien, 12643 Dokus, 604 Kinderfilme
+Filme & Co.: 8060 Einträge aus MediathekView-Filmliste: 3079 Filme, 1475 Krimis, 30 Serien, 12609 Dokus, 607 Kinderfilme
 
 Kategorien:
    27  DE | ARD & ZDF
@@ -20,33 +20,33 @@ Kategorien:
    80  FILME | Neu
   107  FILME | Komödie
   391  FILME | Liebe & Romantik
-   55  FILME | Drama
-   21  FILME | Thriller
+   54  FILME | Drama
+   20  FILME | Thriller
    44  FILME | Western
    14  FILME | Historie & Biografie
     8  FILME | Familie
   364  FILME | A–C
   481  FILME | D–F
   393  FILME | G–I
-  401  FILME | J–L
+  400  FILME | J–L
   286  FILME | M–O
-  482  FILME | P–S
-  661  FILME | T–Z & 0–9
-  467  KRIMIS | Tatort
-   75  KRIMIS | Polizeiruf 110
+  480  FILME | P–S
+  675  FILME | T–Z & 0–9
+  466  KRIMIS | Tatort
+   74  KRIMIS | Polizeiruf 110
    24  KRIMIS | Der Bozen-Krimi
    39  KRIMIS | Der Usedom-Krimi
-   23  KRIMIS | Der Zürich-Krimi
+   22  KRIMIS | Der Zürich-Krimi
    23  KRIMIS | Die Toten vom Bodensee
-   19  KRIMIS | Donna Leon
+   18  KRIMIS | Donna Leon
    28  KRIMIS | Friesland
    22  KRIMIS | Helen Dorn
-   29  KRIMIS | Mankells Wallander
+   30  KRIMIS | Mankells Wallander
    24  KRIMIS | München Mord
    30  KRIMIS | Nord bei Nordwest
    17  KRIMIS | Stralsund
-   61  KRIMIS | Wilsberg
-  597  KRIMIS | Weitere Krimis
+   57  KRIMIS | Wilsberg
+  599  KRIMIS | Weitere Krimis
   150  KINDER | Filme & Märchen
   120  DOKUS | Natur & Tiere
   120  DOKUS | Geschichte
@@ -91,4 +91,4 @@ Kategorien:
     6  TR | Religion
 
 Meldungen:
-717352 Mediathek-Einträge gelesen (MediathekView-Filmliste)
+717880 Mediathek-Einträge gelesen (MediathekView-Filmliste)

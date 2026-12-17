@@ -1,6 +1,6 @@
-Stand: 2026-12-16 14:36 UTC
-Live: 353 Sender (neu gebaut)
-Filme & Co.: 8069 Einträge aus MediathekView-Filmliste: 3083 Filme, 1498 Krimis, 30 Serien, 12472 Dokus, 615 Kinderfilme
+Stand: 2026-12-17 10:06 UTC
+Live: 339 Sender (neu gebaut)
+Filme & Co.: 8060 Einträge aus MediathekView-Filmliste: 3081 Filme, 1492 Krimis, 30 Serien, 12470 Dokus, 611 Kinderfilme
 
 Kategorien:
    27  DE | ARD & ZDF
@@ -11,41 +11,40 @@ Kategorien:
     8  DE | Kinder
    19  DE | Musik
    16  TR | Hauptsender
-   16  TR | Nachrichten
+   15  TR | Nachrichten
     4  TR | Sport
-    9  TR | Kinder
+    7  TR | Kinder
    13  TR | Musik
-    2  TR | Doku
    29  EN | Film-Sender (Englisch)
    80  FILME | Neu
-  105  FILME | Komödie
-  383  FILME | Liebe & Romantik
+  104  FILME | Komödie
+  385  FILME | Liebe & Romantik
    51  FILME | Drama
-   20  FILME | Thriller
+   18  FILME | Thriller
    40  FILME | Western
    14  FILME | Historie & Biografie
     8  FILME | Familie
-  368  FILME | A–C
+  365  FILME | A–C
   487  FILME | D–F
-  402  FILME | G–I
-  380  FILME | J–L
-  294  FILME | M–O
-  496  FILME | P–S
-  656  FILME | T–Z & 0–9
-  468  KRIMIS | Tatort
-   72  KRIMIS | Polizeiruf 110
+  400  FILME | G–I
+  381  FILME | J–L
+  296  FILME | M–O
+  497  FILME | P–S
+  655  FILME | T–Z & 0–9
+  465  KRIMIS | Tatort
+   71  KRIMIS | Polizeiruf 110
    18  KRIMIS | Brokenwood - Mord in Neuseeland
    24  KRIMIS | Der Bozen-Krimi
    38  KRIMIS | Der Usedom-Krimi
    21  KRIMIS | Der Zürich-Krimi
    23  KRIMIS | Die Toten vom Bodensee
    27  KRIMIS | Friesland
-   22  KRIMIS | Helen Dorn
+   19  KRIMIS | Helen Dorn
    30  KRIMIS | Mankells Wallander
    23  KRIMIS | München Mord
    31  KRIMIS | Nord bei Nordwest
    28  KRIMIS | Nord Nord Mord
-   57  KRIMIS | Wilsberg
+   58  KRIMIS | Wilsberg
   613  KRIMIS | Weitere Krimis
   150  KINDER | Filme & Märchen
   120  DOKUS | Natur & Tiere
@@ -86,9 +85,9 @@ Kategorien:
    60  SERIEN | WaPo Bodensee
    60  SERIEN | Watzmann ermittelt
    89  DE | Regional
-   34  TR | Regional
+   26  TR | Regional
     8  DE | Religion
-    6  TR | Religion
+    5  TR | Religion
 
 Meldungen:
-716865 Mediathek-Einträge gelesen (MediathekView-Filmliste)
+715893 Mediathek-Einträge gelesen (MediathekView-Filmliste)

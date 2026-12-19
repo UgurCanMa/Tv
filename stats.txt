@@ -1,6 +1,6 @@
-Stand: 2026-12-18 10:10 UTC
+Stand: 2026-12-19 09:26 UTC
 Live: 339 Sender (neu gebaut)
-Filme & Co.: 3190 Einträge aus MediathekViewWeb: 1261 Filme, 913 Krimis, 7 Serien, 1718 Dokus, 158 Kinderfilme
+Filme & Co.: 8198 Einträge aus MediathekView-Filmliste: 3155 Filme, 1485 Krimis, 30 Serien, 12501 Dokus, 619 Kinderfilme
 
 Kategorien:
    27  DE | ARD & ZDF
@@ -17,60 +17,77 @@ Kategorien:
    13  TR | Musik
    29  EN | Film-Sender (Englisch)
    80  FILME | Neu
-   11  FILME | Komödie
-   38  FILME | Liebe & Romantik
-   23  FILME | Drama
-   10  FILME | Thriller
-    9  FILME | Historie & Biografie
-  163  FILME | A–C
-  166  FILME | D–F
-  165  FILME | G–I
-  125  FILME | J–L
-  157  FILME | M–O
-  212  FILME | P–S
-  273  FILME | T–Z & 0–9
-  418  KRIMIS | Tatort
-   68  KRIMIS | Polizeiruf 110
-    9  KRIMIS | Brokenwood - Mord in Neuseeland
-   10  KRIMIS | Der Amsterdam-Krimi
-    9  KRIMIS | Der Barcelona-Krimi
-   24  KRIMIS | Der Bozen-Krimi
-    9  KRIMIS | Der Irland-Krimi
-   17  KRIMIS | Der Kroatien-Krimi
+  103  FILME | Komödie
+  456  FILME | Liebe & Romantik
+   51  FILME | Drama
+   18  FILME | Thriller
+   40  FILME | Western
+   15  FILME | Historie & Biografie
+    8  FILME | Familie
+  363  FILME | A–C
+  485  FILME | D–F
+  403  FILME | G–I
+  382  FILME | J–L
+  298  FILME | M–O
+  569  FILME | P–S
+  655  FILME | T–Z & 0–9
+  465  KRIMIS | Tatort
+   70  KRIMIS | Polizeiruf 110
+   18  KRIMIS | Brokenwood - Mord in Neuseeland
+   23  KRIMIS | Der Bozen-Krimi
    38  KRIMIS | Der Usedom-Krimi
    22  KRIMIS | Der Zürich-Krimi
-   13  KRIMIS | Ein Krimi aus Passau
-    6  KRIMIS | Kommissar Van der Valk
-   14  KRIMIS | Mankells Wallander
-    8  KRIMIS | Nord bei Nordwest
-  247  KRIMIS | Weitere Krimis
-  145  KINDER | Filme & Märchen
+   23  KRIMIS | Die Toten vom Bodensee
+   26  KRIMIS | Friesland
+   19  KRIMIS | Helen Dorn
+   31  KRIMIS | Mankells Wallander
+   23  KRIMIS | München Mord
+   31  KRIMIS | Nord bei Nordwest
+   29  KRIMIS | Nord Nord Mord
+   57  KRIMIS | Wilsberg
+  607  KRIMIS | Weitere Krimis
+  150  KINDER | Filme & Märchen
   120  DOKUS | Natur & Tiere
   120  DOKUS | Geschichte
-   42  DOKUS | Wissen & Technik
-  106  DOKUS | Reisen & Länder
-   16  DOKUS | True Crime
+  120  DOKUS | Wissen & Technik
+  120  DOKUS | Reisen & Länder
+  120  DOKUS | True Crime
   120  DOKUS | Gesellschaft & Politik
   120  DOKUS | Weitere Dokus
-    5  SERIEN | 200 Jahre Kriminalgeschichte
-   22  SERIEN | Aufgeklärt
-    5  SERIEN | Kriminelle Karrieren
-    9  SERIEN | Mysteriöse Kriminalfälle der DDR
-    6  SERIEN | Rätselhafte Kriminalfälle der Geschichte
-    6  SERIEN | Tatort Ukraine: Menschen ‎im Krieg
-    4  SERIEN | Tatort White House Farm
+   60  SERIEN | Der Bergdoktor
+   60  SERIEN | Die Bergretter
+   60  SERIEN | Bettys Diagnose
+   60  SERIEN | Bianca - Wege zum Glück
+   60  SERIEN | Dahoam is Dahoam
+   60  SERIEN | Durch die Wildnis
+   60  SERIEN | Ermittler!
+   60  SERIEN | Die Fallers
+   60  SERIEN | Feuer & Flamme
+   60  SERIEN | Find me in Paris
+   60  SERIEN | Großstadtrevier
+   60  SERIEN | In aller Freundschaft
+   60  SERIEN | In aller Freundschaft - Die jungen Ärzte
+   60  SERIEN | Die Kanzlei
+   60  SERIEN | Der letzte Zeuge
+   60  SERIEN | Mittendrin - Flughafen Frankfurt
+   60  SERIEN | Morden im Norden
+   60  SERIEN | Notruf Hafenkante
+   60  SERIEN | Rentnercops
+   60  SERIEN | Die Rosenheim-Cops
+   60  SERIEN | Die Schwarzwaldklinik
+   60  SERIEN | SOKO Leipzig
+   60  SERIEN | SOKO Stuttgart
+   60  SERIEN | SOKO Wismar
+   60  SERIEN | Sturm der Liebe
+   60  SERIEN | This Is Us - Das ist Leben
+   60  SERIEN | Tierärztin Dr. Mertens
+   60  SERIEN | Tiere bis unters Dach
+   60  SERIEN | WaPo Bodensee
+   60  SERIEN | Watzmann ermittelt
    89  DE | Regional
    26  TR | Regional
     8  DE | Religion
     5  TR | Religion
 
 Meldungen:
-Filmliste https://liste.mediathekview.de/Filmliste-akt.xz: https://liste.mediathekview.de/Filmliste-akt.xz: <urlopen error [Errno 110] Connection timed out>
-Filmliste https://verteiler1.mediathekview.de/Filmliste-akt.xz: https://verteiler1.mediathekview.de/Filmliste-akt.xz: <urlopen error [Errno 110] Connection timed out>
-Filmliste https://verteiler2.mediathekview.de/Filmliste-akt.xz: https://verteiler2.mediathekview.de/Filmliste-akt.xz: <urlopen error [Errno -2] Name or service not known>
-Filmliste https://verteiler3.mediathekview.de/Filmliste-akt.xz: https://verteiler3.mediathekview.de/Filmliste-akt.xz: <urlopen error [Errno -2] Name or service not known>
-Filmliste https://verteiler4.mediathekview.de/Filmliste-akt.xz: https://verteiler4.mediathekview.de/Filmliste-akt.xz: <urlopen error [Errno -2] Name or service not known>
-Filmliste https://verteiler5.mediathekview.de/Filmliste-akt.xz: https://verteiler5.mediathekview.de/Filmliste-akt.xz: <urlopen error [Errno -2] Name or service not known>
-Filmliste https://verteiler6.mediathekview.de/Filmliste-akt.xz: https://verteiler6.mediathekview.de/Filmliste-akt.xz: <urlopen error [Errno -2] Name or service not known>
-Filmliste nicht verfügbar (https://verteiler6.mediathekview.de/Filmliste-akt.xz: <urlopen error [Errno -2] Name or service not known>), versuche MediathekViewWeb …
-9496 Mediathek-Einträge gelesen (MediathekViewWeb)
+716523 Mediathek-Einträge gelesen (MediathekView-Filmliste)

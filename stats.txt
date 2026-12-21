@@ -1,6 +1,6 @@
-Stand: 2026-12-20 09:34 UTC
+Stand: 2026-12-21 10:53 UTC
 Live: 339 Sender (neu gebaut)
-Filme & Co.: 8230 Einträge aus MediathekView-Filmliste: 3165 Filme, 1508 Krimis, 30 Serien, 12505 Dokus, 625 Kinderfilme
+Filme & Co.: 8243 Einträge aus MediathekView-Filmliste: 3172 Filme, 1510 Krimis, 30 Serien, 12522 Dokus, 636 Kinderfilme
 
 Kategorien:
    27  DE | ARD & ZDF
@@ -18,20 +18,20 @@ Kategorien:
    29  EN | Film-Sender (Englisch)
    80  FILME | Neu
   102  FILME | Komödie
-  457  FILME | Liebe & Romantik
-   50  FILME | Drama
+  460  FILME | Liebe & Romantik
+   51  FILME | Drama
    18  FILME | Thriller
    40  FILME | Western
    15  FILME | Historie & Biografie
     8  FILME | Familie
-  363  FILME | A–C
-  486  FILME | D–F
+  366  FILME | A–C
+  487  FILME | D–F
   401  FILME | G–I
-  386  FILME | J–L
-  299  FILME | M–O
-  570  FILME | P–S
-  660  FILME | T–Z & 0–9
-  465  KRIMIS | Tatort
+  389  FILME | J–L
+  298  FILME | M–O
+  569  FILME | P–S
+  662  FILME | T–Z & 0–9
+  467  KRIMIS | Tatort
    70  KRIMIS | Polizeiruf 110
    23  KRIMIS | Der Bozen-Krimi
    38  KRIMIS | Der Usedom-Krimi
@@ -90,4 +90,4 @@ Kategorien:
     5  TR | Religion
 
 Meldungen:
-716237 Mediathek-Einträge gelesen (MediathekView-Filmliste)
+716373 Mediathek-Einträge gelesen (MediathekView-Filmliste)

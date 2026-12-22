@@ -1,6 +1,6 @@
-Stand: 2026-12-21 10:53 UTC
+Stand: 2026-12-22 10:30 UTC
 Live: 339 Sender (neu gebaut)
-Filme & Co.: 8243 Einträge aus MediathekView-Filmliste: 3172 Filme, 1510 Krimis, 30 Serien, 12522 Dokus, 636 Kinderfilme
+Filme & Co.: 8244 Einträge aus MediathekView-Filmliste: 3166 Filme, 1516 Krimis, 30 Serien, 12531 Dokus, 639 Kinderfilme
 
 Kategorien:
    27  DE | ARD & ZDF
@@ -17,27 +17,27 @@ Kategorien:
    13  TR | Musik
    29  EN | Film-Sender (Englisch)
    80  FILME | Neu
-  102  FILME | Komödie
+  103  FILME | Komödie
   460  FILME | Liebe & Romantik
    51  FILME | Drama
    18  FILME | Thriller
    40  FILME | Western
    15  FILME | Historie & Biografie
     8  FILME | Familie
-  366  FILME | A–C
-  487  FILME | D–F
-  401  FILME | G–I
+  364  FILME | A–C
+  489  FILME | D–F
+  400  FILME | G–I
   389  FILME | J–L
   298  FILME | M–O
-  569  FILME | P–S
-  662  FILME | T–Z & 0–9
-  467  KRIMIS | Tatort
-   70  KRIMIS | Polizeiruf 110
+  568  FILME | P–S
+  658  FILME | T–Z & 0–9
+  466  KRIMIS | Tatort
+   71  KRIMIS | Polizeiruf 110
    23  KRIMIS | Der Bozen-Krimi
-   38  KRIMIS | Der Usedom-Krimi
+   37  KRIMIS | Der Usedom-Krimi
    22  KRIMIS | Der Zürich-Krimi
    23  KRIMIS | Die Toten vom Bodensee
-   34  KRIMIS | Ein starkes Team
+   38  KRIMIS | Ein starkes Team
    26  KRIMIS | Friesland
    19  KRIMIS | Helen Dorn
    31  KRIMIS | Mankells Wallander
@@ -45,7 +45,7 @@ Kategorien:
    31  KRIMIS | Nord bei Nordwest
    30  KRIMIS | Nord Nord Mord
    57  KRIMIS | Wilsberg
-  613  KRIMIS | Weitere Krimis
+  616  KRIMIS | Weitere Krimis
   150  KINDER | Filme & Märchen
   120  DOKUS | Natur & Tiere
   120  DOKUS | Geschichte
@@ -90,4 +90,4 @@ Kategorien:
     5  TR | Religion
 
 Meldungen:
-716373 Mediathek-Einträge gelesen (MediathekView-Filmliste)
+716648 Mediathek-Einträge gelesen (MediathekView-Filmliste)

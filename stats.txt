@@ -1,6 +1,6 @@
-Stand: 2026-12-31 11:17 UTC
+Stand: 2027-01-01 11:27 UTC
 Live: 337 Sender (neu gebaut)
-Filme & Co.: 8276 Einträge aus MediathekView-Filmliste: 3187 Filme, 1515 Krimis, 30 Serien, 12450 Dokus, 684 Kinderfilme
+Filme & Co.: 8291 Einträge aus MediathekView-Filmliste: 3210 Filme, 1505 Krimis, 30 Serien, 12436 Dokus, 690 Kinderfilme
 
 Kategorien:
    27  DE | ARD & ZDF
@@ -17,20 +17,20 @@ Kategorien:
    13  TR | Musik
    29  EN | Film-Sender (Englisch)
    80  FILME | Neu
-  108  FILME | Komödie
-  464  FILME | Liebe & Romantik
+  109  FILME | Komödie
+  465  FILME | Liebe & Romantik
    51  FILME | Drama
    19  FILME | Thriller
    43  FILME | Western
    14  FILME | Historie & Biografie
     8  FILME | Familie
-  368  FILME | A–C
-  493  FILME | D–F
-  406  FILME | G–I
-  389  FILME | J–L
-  302  FILME | M–O
+  366  FILME | A–C
+  497  FILME | D–F
+  405  FILME | G–I
+  405  FILME | J–L
+  306  FILME | M–O
   569  FILME | P–S
-  660  FILME | T–Z & 0–9
+  662  FILME | T–Z & 0–9
   469  KRIMIS | Tatort
    73  KRIMIS | Polizeiruf 110
    23  KRIMIS | Der Bozen-Krimi
@@ -41,11 +41,11 @@ Kategorien:
    41  KRIMIS | Ein starkes Team
    25  KRIMIS | Friesland
    30  KRIMIS | Mankells Wallander
-   23  KRIMIS | München Mord
+   22  KRIMIS | München Mord
    30  KRIMIS | Nord bei Nordwest
    30  KRIMIS | Nord Nord Mord
    57  KRIMIS | Wilsberg
-  611  KRIMIS | Weitere Krimis
+  602  KRIMIS | Weitere Krimis
   150  KINDER | Filme & Märchen
   120  DOKUS | Natur & Tiere
   120  DOKUS | Geschichte
@@ -90,4 +90,4 @@ Kategorien:
     5  TR | Religion
 
 Meldungen:
-715930 Mediathek-Einträge gelesen (MediathekView-Filmliste)
+715746 Mediathek-Einträge gelesen (MediathekView-Filmliste)

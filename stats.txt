@@ -1,6 +1,6 @@
-Stand: 2027-01-01 11:27 UTC
+Stand: 2027-01-02 10:37 UTC
 Live: 337 Sender (neu gebaut)
-Filme & Co.: 8291 Einträge aus MediathekView-Filmliste: 3210 Filme, 1505 Krimis, 30 Serien, 12436 Dokus, 690 Kinderfilme
+Filme & Co.: 8294 Einträge aus MediathekView-Filmliste: 3212 Filme, 1504 Krimis, 30 Serien, 12429 Dokus, 698 Kinderfilme
 
 Kategorien:
    27  DE | ARD & ZDF
@@ -18,20 +18,20 @@ Kategorien:
    29  EN | Film-Sender (Englisch)
    80  FILME | Neu
   109  FILME | Komödie
-  465  FILME | Liebe & Romantik
-   51  FILME | Drama
-   19  FILME | Thriller
+  466  FILME | Liebe & Romantik
+   53  FILME | Drama
+   18  FILME | Thriller
    43  FILME | Western
    14  FILME | Historie & Biografie
     8  FILME | Familie
   366  FILME | A–C
-  497  FILME | D–F
-  405  FILME | G–I
-  405  FILME | J–L
-  306  FILME | M–O
-  569  FILME | P–S
-  662  FILME | T–Z & 0–9
-  469  KRIMIS | Tatort
+  496  FILME | D–F
+  406  FILME | G–I
+  406  FILME | J–L
+  307  FILME | M–O
+  571  FILME | P–S
+  660  FILME | T–Z & 0–9
+  470  KRIMIS | Tatort
    73  KRIMIS | Polizeiruf 110
    23  KRIMIS | Der Bozen-Krimi
    35  KRIMIS | Der Usedom-Krimi
@@ -39,13 +39,13 @@ Kategorien:
    23  KRIMIS | Die Toten vom Bodensee
    21  KRIMIS | Donna Leon
    41  KRIMIS | Ein starkes Team
-   25  KRIMIS | Friesland
+   24  KRIMIS | Friesland
    30  KRIMIS | Mankells Wallander
-   22  KRIMIS | München Mord
+   20  KRIMIS | München Mord
    30  KRIMIS | Nord bei Nordwest
    30  KRIMIS | Nord Nord Mord
    57  KRIMIS | Wilsberg
-  602  KRIMIS | Weitere Krimis
+  603  KRIMIS | Weitere Krimis
   150  KINDER | Filme & Märchen
   120  DOKUS | Natur & Tiere
   120  DOKUS | Geschichte
@@ -64,6 +64,7 @@ Kategorien:
    60  SERIEN | Die Fallers
    60  SERIEN | Feuer & Flamme
    60  SERIEN | Find me in Paris
+   60  SERIEN | Gossip Girl
    60  SERIEN | Großstadtrevier
    60  SERIEN | In aller Freundschaft
    60  SERIEN | In aller Freundschaft - Die jungen Ärzte
@@ -80,7 +81,6 @@ Kategorien:
    60  SERIEN | SOKO Wismar
    60  SERIEN | Sturm der Liebe
    60  SERIEN | This Is Us - Das ist Leben
-   60  SERIEN | Tierärztin Dr. Mertens
    60  SERIEN | Tiere bis unters Dach
    60  SERIEN | WaPo Bodensee
    60  SERIEN | Watzmann ermittelt
@@ -90,4 +90,4 @@ Kategorien:
     5  TR | Religion
 
 Meldungen:
-715746 Mediathek-Einträge gelesen (MediathekView-Filmliste)
+715737 Mediathek-Einträge gelesen (MediathekView-Filmliste)
